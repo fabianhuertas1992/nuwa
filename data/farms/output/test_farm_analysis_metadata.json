@@ -1,0 +1,55 @@
+{
+  "cardanoNFT": {
+    "721": {
+      "POLICY_ID_PLACEHOLDER": {
+        "farm-libano-001": {
+          "name": "Digital Twin - Finca Líbano",
+          "description": "Verified carbon baseline and EUDR compliance certificate for Finca Líbano",
+          "image": "ipfs://bafkreiammew7jqndu6vasvp2ucoh2hznuilhfjtx6lsyzxdrfuecgilfzy",
+          "mediaType": "application/json",
+          "files": [
+            {
+              "name": "Farm Analysis Data",
+              "mediaType": "application/json",
+              "src": "ipfs://bafkreiammew7jqndu6vasvp2ucoh2hznuilhfjtx6lsyzxdrfuecgilfzy"
+            }
+          ],
+          "attributes": {
+            "Farm ID": "farm-libano-001",
+            "Owner": "N/A",
+            "Location": "{}",
+            "Baseline Carbon (tCO2e)": 6061.03,
+            "NDVI Mean": 0.738,
+            "EUDR Compliant": "Yes",
+            "Deforestation %": 2.6,
+            "Area (ha)": 45.6693,
+            "Methodology": "VM0042",
+            "Analysis Date": "2026-01-14T09:14:13.445937",
+            "IPFS Hash": "bafkreiammew7jqndu6vasvp2ucoh2hznuilhfjtx6lsyzxdrfuecgilfzy"
+          }
+        }
+      }
+    }
+  },
+  "simple": {
+    "type": "FarmDigitalTwin",
+    "version": "1.0",
+    "farmId": "farm-libano-001",
+    "name": "Finca Líbano",
+    "owner": "N/A",
+    "location": {},
+    "metrics": {
+      "baselineCarbonTCO2e": 6061.03,
+      "ndviMean": 0.738,
+      "eudrCompliant": true,
+      "deforestationPercent": 2.6,
+      "areaHa": 45.6693
+    },
+    "ipfs": {
+      "analysisHash": "bafkreiammew7jqndu6vasvp2ucoh2hznuilhfjtx6lsyzxdrfuecgilfzy",
+      "analysisUrl": "https://gateway.pinata.cloud/ipfs/bafkreiammew7jqndu6vasvp2ucoh2hznuilhfjtx6lsyzxdrfuecgilfzy"
+    },
+    "verificationDate": "2026-01-14T15:40:35.378919",
+    "methodology": "Verra VM0042"
+  }
+}
